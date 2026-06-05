@@ -17,4 +17,26 @@ Design Pattern Choices
 4. Singleton for FileSystem itself
 
 
+Sample Output for the Code in demo File
+I Live in Bengaluru
+Hello I am Prince
+/
+Prince
+Prince.txt
+Rishu
+Address.txt
+Rishu.txt
+Qualifications
+EarlyEducation
+/Rishu/
+/Rishu/Qualifications/
+/Rishu/
+2 Files found!!
+Rishu
+Rishu.txt
+
+Process finished with exit code 0
+
+
+
 
