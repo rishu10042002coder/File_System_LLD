@@ -6,6 +6,8 @@ Requirements:
 2. User should be able to search file and folders with name
 3. User should be able to filter files depending on different things like name should match rishu and size should be 
    greater than 50kb
+4. Support operations like pwd, mkdir, cd and cd..
+5. Different filtering techniques like filter with combination of name and size
 
 Design Pattern Choices
 

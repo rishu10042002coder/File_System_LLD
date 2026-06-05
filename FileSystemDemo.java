@@ -5,7 +5,7 @@ import java.util.Map;
 
 public class FileSystemDemo {
     public static void main(String[] args){
-        FileSystem fileSystem = new FileSystem();
+        FileSystem fileSystem = FileSystem.getInstance();
         fileSystem.mkdir("/Rishu");
         fileSystem.mkdir("/Prince");
         fileSystem.addFile("/Rishu/Rishu.txt","Hello I am Rishu");

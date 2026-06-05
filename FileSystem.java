@@ -11,10 +11,17 @@ import java.util.Map;
 public class FileSystem {
     private Folder root;
     private Folder currentDirectory;
-    public FileSystem() {
+    private static FileSystem instance;
+    private FileSystem() {
         this.root = new Folder("/");
         this.currentDirectory = this.root;
 
+    }
+    public static FileSystem getInstance() {
+        if (instance == null) {
+            instance = new FileSystem();
+        }
+        return instance;
     }
 
     public Folder findParent(String path,boolean createMissingFolder){
